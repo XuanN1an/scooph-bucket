@@ -2,12 +2,12 @@
   "schema": 1,
   "package": "com.predidit.kazumi",
   "name": "Kazumi",
-  "versionCode": 214082,
-  "versionName": "2.4.8",
+  "versionCode": 214092,
+  "versionName": "2.4.9",
   "apk": {
-    "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_android_2.4.8.apk",
-    "size": 32657838,
-    "sha256": "da7df31c32cb2bb165b68268f442dbe112335f8d3500f8ca9a12c7931e688cc1"
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_android_2.4.9.apk",
+    "size": 32698604,
+    "sha256": "6aa0596a59ae2fabea616174e2c0a00f14b2b35e94c7ce09e5e21223beee42ee"
   },
   "source": "https://github.com/Predidit/Kazumi",
   "minSdk": 24,
