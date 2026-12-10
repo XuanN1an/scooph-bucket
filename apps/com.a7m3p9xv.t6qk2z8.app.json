@@ -2,12 +2,12 @@
   "schema": 1,
   "package": "com.a7m3p9xv.t6qk2z8.app",
   "name": "JMComic",
-  "versionCode": 20114,
-  "versionName": "2.1.14",
+  "versionCode": 20115,
+  "versionName": "2.1.15",
   "apk": {
-    "url": "https://github.com/hect0x7/JMComic-APK/releases/download/2.1.14/2.1.14.apk",
-    "size": 5213789,
-    "sha256": "07303788fae2d027e3c8a4a1d766aacd5f4668f022bbc84a1fdb652ffaab66d3"
+    "url": "https://github.com/hect0x7/JMComic-APK/releases/download/2.1.15/2.1.15.apk",
+    "size": 5257843,
+    "sha256": "cc534a2eb10d8abe22809aaecea24322b012e103a41350f21cebe7be9ed7803f"
   },
   "source": "https://github.com/hect0x7/JMComic-APK",
   "minSdk": 23,
