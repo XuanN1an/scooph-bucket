@@ -2,12 +2,12 @@
   "schema": 1,
   "package": "com.predidit.kazumi",
   "name": "Kazumi",
-  "versionCode": 215002,
-  "versionName": "2.5.0",
+  "versionCode": 215012,
+  "versionName": "2.5.1",
   "apk": {
-    "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_android_2.5.0.apk",
-    "size": 32862444,
-    "sha256": "786f9b6d67ce74e423ee8baf6a00991d735541874baf46ff223fe3995f63ea6f"
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_android_2.5.1.apk",
+    "size": 32858348,
+    "sha256": "45571c536883fb65bb9a95446b0cfc03ed481679c4231a5ae24bd2f301c28a1e"
   },
   "source": "https://github.com/Predidit/Kazumi",
   "minSdk": 24,
